@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><!--  מגדיר לקומפיילר מה התוצר הסופי של הקימפול קובץ EXE-->
+    <TargetFramework>net9.0</TargetFramework><!-- מגדיר באיזו גרסה של ה-.NET Runtime והספריות הרשמיות של Microsoft הפרויקט משתמש.-->
+    <ImplicitUsings>enable</ImplicitUsings><!-- When set to enable, the SDK automatically adds using directives 
+    (similar to #include in C++ or import in Java) for the most common namespaces 
+    (System, System.Collections.Generic, System.IO, System.Linq, etc.), 
+    even if you didn't explicitly write them at the top of your file.-->
+    <Nullable>enable</Nullable><!-- מפעיל מנגנון אזהרות סטטי בזמן קימפול למניעת שגיאות ה-Null המפורסמות (NullReferenceException).-->
+    <!-- 1. ביטול הכללת הקבצים האוטומטית של ה-SDK -->
+     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <!-- 2. הגדרה מפורשת של הקבצים שאתה מאשר לקמפל -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+
+</Project>
